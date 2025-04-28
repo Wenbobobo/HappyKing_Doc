@@ -1,53 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh"> <!-- 定义主要语言为中文 -->
 <head>
   <meta charset="UTF-8">
-  <title>HappyKing Documentation</title>
+  <title>HappyKing Doc</title> <!-- 浏览器标签页标题 -->
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-  <meta name="description" content="Documentation for HappyKing Project">
+  <meta name="description" content="HappyKing 项目官方文档"> <!-- 网站描述 -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
-  <!-- 支持中文搜索 -->
-  <style>
-    .sidebar-nav .section-link {
-      font-weight: bold;
-    }
-  </style>
+  <!-- Docsify 核心 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-defaults.css">
 </head>
 <body>
-  <div id="app"></div>
+  <!-- 这是 Docsify 渲染内容的入口 -->
+  <div id="app">加载中...</div>
+
   <script>
     window.$docsify = {
-      name: 'HappyKing',
-      repo: '', // 可选：你的 GitHub 仓库地址
-      loadSidebar: true,
-      subMaxLevel: 3,
-      alias: {
+      name: 'HappyKing Project', // 文档网站名称，显示在侧边栏顶部
+      repo: '你的GitHub用户名/你的仓库名', // 替换成你的仓库地址，方便跳转
+      loadSidebar: true, // 加载自定义侧边栏 _sidebar.md
+      subMaxLevel: 3, // 侧边栏目录显示的最大层级
+      alias: { // 别名，用于正确加载侧边栏
         '/.*/_sidebar.md': '/_sidebar.md'
       },
-      search: {
-        paths: 'auto',
-        placeholder: '搜索',
-        noData: '找不到结果',
-        // 支持中文搜索
-        depth: 6,
-        maxAge: 86400000 // 过期时间，单位毫秒，一天
-      },
-      // 添加 Tabs 插件支持中英文切换
+      auto2top: true, // 切换页面后自动滚动到顶部
+      search: 'auto', // 启用搜索插件（需要额外引入JS）
+      // 配置多语言支持 (重要!)
       tabs: {
-        persist    : true,      // default
-        sync       : true,      // default
-        theme      : 'classic', // default
-        tabComments: true,      // default
-        tabHeadings: true       // default
-      }
+        persist    : true,      // 是否持久化标签选项卡选择
+        sync       : true,      // 是否跨设备同步选项卡选择
+        theme      : 'classic', // 选项卡主题 ('classic', 'material')
+        tabComments: true,      // 是否在选项卡标签上添加评论
+        tabHeadings: true       // 是否将标题转换为选项卡
+      },
+      // 用于语言切换的配置
+      // 注意：这里只是示例，实际配置需要配合目录结构或插件
+      // 简单方式：通过不同入口HTML或配置实现
+      // 推荐方式：使用 docsify-tabs 插件或特定目录结构
+      // 此处暂不配置复杂切换逻辑，先保证基础中文版能运行
     }
   </script>
-  <!-- Docsify v4 -->
-  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <!-- Docsify 核心 JavaScript -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
   <!-- 搜索插件 -->
   <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
-  <!-- Tabs 插件 -->
-  <script src="//cdn.jsdelivr.net/npm/docsify-tabs@1"></script>
+  <!-- 多语言/Tabs 插件 (如果需要tab形式切换) -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-tabs@1/dist/docsify-tabs.min.js"></script>
+  <!-- 复制到剪贴板插件 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <!-- Zoom Image 插件 -->
+  <script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/zoom-image.min.js"></script>
 </body>
 </html>
