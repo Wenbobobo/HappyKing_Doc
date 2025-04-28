@@ -2,7 +2,7 @@
 
 <div align="center">
 
-*基于Web3的内容创作与社交平台*
+*Web3 内容创作与社交平台*
 
 </div>
 
@@ -15,13 +15,9 @@ HappyKing 是一个革新性的 Web3 平台，将内容创作、社区交互与�
 ## 核心文档
 
 * **[核心概念 (Core Concepts)](core-concepts/overview.md)**：了解构成 HappyKing 平台的基础元素，如空间 (Space)、新闻 (News) 和代币设计 (HK)。
-
 * **[应用场景 (Use Cases)](use-cases/overview.md)**：探索 HappyKing 平台的主要用户和常见场景，如 Meme 创作分享、社区建设等。
-
 * **[技术栈 (Technology)](technology/overview.md)**：了解项目所使用的前端、后端、区块链等技术方案。
-
 * **[代币经济学 (Tokenomics)](tokenomics/overview.md)**：深入探讨 HK 代币的设计、分配、价值捕获和治理机制。
-
 * **[路线图 (Roadmap)](roadmap.md)**：查看项目的发展规划和未来里程碑。
 
 ## 主要特性
