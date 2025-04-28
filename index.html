@@ -12,15 +12,22 @@
 <body>
   <!-- 这是 Docsify 渲染内容的入口 -->
   <div id="app">加载中...</div>
+  <nav>
+    <a href="#/">中文</a>
+    <a href="#/en/">English</a>
+  </nav>
 
   <script>
     window.$docsify = {
       name: 'HappyKing Project', // 文档网站名称，显示在侧边栏顶部
-      repo: '你的GitHub用户名/你的仓库名', // 替换成你的仓库地址，方便跳转
+      repo: '', // 替换成你的仓库地址，方便跳转
       loadSidebar: true, // 加载自定义侧边栏 _sidebar.md
       subMaxLevel: 3, // 侧边栏目录显示的最大层级
       alias: { // 别名，用于正确加载侧边栏
-        '/.*/_sidebar.md': '/_sidebar.md'
+        '/en/(.*/_sidebar.md)': '/en/_sidebar.md',
+        '/(_sidebar.md)': '/_sidebar.md',
+        '/en/(.*)': '/en/$1',
+        '/(.*)': '/$1'
       },
       auto2top: true, // 切换页面后自动滚动到顶部
       search: 'auto', // 启用搜索插件（需要额外引入JS）
