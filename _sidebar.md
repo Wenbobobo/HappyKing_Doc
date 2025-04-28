@@ -20,19 +20,10 @@
   * [代币发行与交易](features/token-trading.md)
   * [NFT 铸造与收藏](features/nft-minting.md)
   * [用户资料](features/user-profile.md)
-* **代币经济学 (HK 代币)**
-
+* **HK 代币经济学 **
   * [概述](tokenomics/overview.md)
-  * [代币分配](tokenomics/distribution.md) `<!-- [待补充] -->`
-  * [效用与价值捕获](tokenomics/utility.md) `<!-- [部分待定] -->`
-  * [收入来源与分享](tokenomics/revenue.md)
 * **技术**
-
-  * [架构概述](technology/architecture.md)
-  * [智能合约](technology/smart-contracts.md) `<!-- [可后续补充细节] -->`
-  * [去中心化存储](technology/storage.md) `<!-- [待确认] -->`
-  * [AI 集成](technology/ai.md)
-  * [支持的区块链](technology/blockchains.md)
+  * [概述](technology/Overview.md)
 * **路线图**
 
   * [短期目标](roadmap/short-term.md)
@@ -46,5 +37,4 @@
   * [面向广告主 (新闻发布者)](faq/advertisers.md)
 * **社区与资源**
 
-  * [加入我们](community/join.md) `<!-- [待补充] -->`
-  * [Logo 与品牌资源](community/branding.md) `<!-- [待补充] -->`
+  * [关于我们](community/join.md)

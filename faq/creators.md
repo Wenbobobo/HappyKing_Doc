@@ -1,4 +1,4 @@
-# 面向创作者的问题 (For Creators)
+# For Creators
 
 **Q1: 如何在 HappyKing 上创建内容（空间）？**
 
@@ -14,7 +14,7 @@ A3: 当您的空间热度达到系统设定的阈值时，平台将自动为该�
 
 **Q4: 什么是 AI 生成的 NFT？我如何获得它？**
 
-A4: 当您的空间成功发行代币后，作为创作者，您将有资格铸造（Mint）一个由 AI 根据您空间内容（如核心图像或视频帧）生成的独特 NFT。这个 NFT 是您创作成果和社区认可的象征。详情请见 [AI 生成 NFT (AI-Generated NFTs)](../core-concepts/ai-nfts.md) 和 [NFT 铸造与收藏 (NFT Minting & Collection)](../features/nft-minting.md)。
+A4: 当您的空间成功发行代币后，作为创作者，您将有资格铸造（Mint）一个由 AI 根据您空间内容（如核心图像或视频帧）生成的独特 NFT。这个 NFT 是您创作成果和社区认可的象征。详情请见 [AI 生成 NFT (AI-Generated NFTs)](../core-concepts/ai-nfts.md) 和 [NFT 铸造与收藏 (NFT Minting &amp; Collection)](../features/nft-minting.md)。
 
 **Q5: 作为创作者，我可以通过 HappyKing 获得哪些收益？**
 

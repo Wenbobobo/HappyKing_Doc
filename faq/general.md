@@ -1,4 +1,4 @@
-# 常见问题解答 (General Questions)
+# General Questions
 
 **Q1: HappyKing 是什么？**
 
@@ -22,4 +22,4 @@ A5: 请参考我们的 [路线图 (Roadmap)](../roadmap.md) 了解详细的项�
 
 **Q6: 如何联系 HappyKing 团队或社区？**
 
-A6: 您可以通过 [社区与资源 (Community & Resources)](../community/join.md) 页面找到我们的官方社交媒体链接和社区入口 [待补充具体链接]。
+A6: 您可以通过 [社区与资源 (Community &amp; Resources)](../community/join.md) 页面找到我们的官方社交媒体链接和社区入口 [待补充具体链接]。

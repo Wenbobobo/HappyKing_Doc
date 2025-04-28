@@ -1,4 +1,4 @@
-# 面向广告主（新闻发布者）的问题 (For Advertisers/News Publishers)
+# For Advertisers/News Publishers
 
 **Q1: HappyKing 的“新闻”功能是什么？**
 
